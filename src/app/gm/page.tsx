@@ -1,5 +1,10 @@
-import GMConsoleScreen from '@/features/gm/GMConsoleScreen';
+import GMConsoleScreen from "@/features/gm/GMConsoleScreen";
+import { SessionProvider } from "@/shared/context/SessionContext";
 
 export default function GMPage() {
-  return <GMConsoleScreen />;
+	return (
+		<SessionProvider>
+			<GMConsoleScreen />
+		</SessionProvider>
+	);
 }

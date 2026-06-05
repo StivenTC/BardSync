@@ -4,6 +4,15 @@
   text-align: center;
 }
 
+// The player must stay rendered (not display:none) or browsers suspend the
+// YouTube iframe's audio. Hide it visually while keeping it active.
 .hiddenPlayer {
-  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+  overflow: hidden;
 }
